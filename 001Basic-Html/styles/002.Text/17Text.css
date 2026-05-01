@@ -1,0 +1,27 @@
+.p{
+    font-family: arial;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  .dollar{
+    font-size: 32px;
+    margin-bottom: 5px;
+  }
+  .usd{
+    font-size: 16px;
+    color: rgb(100, 100, 100);
+  }
+  .profits{
+    color: rgb(24, 128, 56);
+    font-size: 16px;
+    margin-bottom: 7px;
+  }
+  .hours{
+    color: rgb(100, 100, 100);
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+  .red{
+    color: rgb(235, 39, 39);
+    font-size: 16px;
+  }

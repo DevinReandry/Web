@@ -1,0 +1,313 @@
+.subscribe-button{
+    background-color: rgb(204, 0, 0);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding-right: 16px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+    border-radius:2px;
+    cursor: pointer;
+    margin-right: 8px;
+    margin-bottom: 20px;
+    transition: opacity 0,15s;
+  }
+  .subscribe-button:hover{
+    opacity: 0.5;
+  }
+  .subscribe-button:active{
+    opacity: 0.3;
+  }
+
+
+  .join-button{
+    background-color: #ffffff;
+    color: rgb(41, 118, 211);
+    border-style: solid;
+    border-color: rgb(41, 118, 211);
+    border-radius: 2px;
+    border-width: 1px;
+    padding-top: 11px;
+    padding-bottom: 11px;
+    padding-left: 20px;
+    padding-right: 20px;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: background-color 0.15s,
+      color 0.15s;
+  }
+  .join-button:hover{
+    background-color: rgb(41, 118, 211);
+    color: white;
+  }
+  .join-button:active{
+    opacity: 0.3;
+  }
+
+
+  .tweet-button{
+    background-color: rgb(0, 149, 255);
+    color: white;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+    padding-right: 17px;
+    border: none;
+    border-radius:25px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    transition: box-shadow 0.15s;
+    margin-right: 8px;
+  }
+  .tweet-button:hover{
+    box-shadow: 0px 5px 10px rgba(17, 17, 17, 0.15);
+  }
+
+
+  .request-button{
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 12px;
+    padding-right: 12px;
+    border: none;
+    background-color:rgb(0, 0, 0);
+    color: white;
+    cursor: pointer;
+    transition: opacity 0.15s;
+    font-size: 12px;
+    margin-right: 8px;
+    transition: opacity 0.15s;
+  }
+  .request-button:hover{
+    opacity: 0.7;
+  }
+
+
+  .add-button{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 50px;
+    padding-left: 50px;
+    font-weight: bold;
+    border: none;
+    background-color: rgb(255, 216, 20);
+    cursor: pointer;
+    border-radius: 30px;
+    font-size: 11px;
+    margin-right: 8px;
+    transition: backgroumd-color 0.15s;
+  }
+  .add-button:hover{
+    background-color: rgb(245, 205, 20);
+  }
+
+  .sign-button{
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 17px;
+    padding-right: 17px;
+    background-color: rgb(46, 164, 79);
+    cursor: pointer;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    margin-right: 8px;
+    transition: box-shadow 0.15s;
+  }
+  .sign-button:hover{
+    box-shadow: 0 2px 5px rgba(17, 17, 17, 0.15)
+  }
+
+
+  .get-button{
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 22px;
+    padding-right: 22px;
+    background-color:rgb(121, 82, 179);
+    color: white;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    margin-right: 8px;
+    transition: background-color 0.15s;
+  }
+  .get-button:hover{
+    background-color:rgb(120, 70, 160);
+  }
+  .download-button{
+    padding-top: 11px;
+    padding-bottom: 11px;
+    padding-left: 22px;
+    padding-right: 22px;
+    color:rgb(108, 117, 125);
+    cursor: pointer;
+    border-color: rgb(108, 117, 125);
+    border-width: 1px;
+    background-color: white;
+    border-radius: 5px;
+    transition: background-color 0.15s,
+      color 0.15s;
+    margin-right: 8px;
+  }
+  .download-button:hover{
+    color:white;
+    background-color: rgb(108, 117, 125);
+  }
+
+
+  .apply-button{
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: white;
+    background-color:rgb(10, 102, 194);
+    cursor: pointer;
+    border: none;
+    border-radius: 30px;
+    margin-right: 8px;
+    transition: background-color 0.15s;
+  }
+  .apply-button:hover{
+    background-color:rgb(25, 78, 148);
+  }
+  .save-button{
+    padding-top: 11px;
+    padding-bottom: 11px;
+    padding-left: 25px;
+    padding-right: 25px;
+    border-width: 1px;
+    border-radius: 30px;
+    cursor: pointer;
+    color: rgb(10, 102, 194);
+    background-color: white;
+    border-color: rgb(10, 102, 194);
+    transition: border-width 0.15s, background-color 0.15s, padding-top 0.15s, padding-bottom 0.15s;
+  }
+  .save-button:hover{
+    border-width: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background-color:rgb(230, 255, 253);
+  }
+
+
+  .backtoamazon-text:hover{
+    color:rgb(255, 136, 0);
+  }
+  .shoe-price{
+    color:rgb(0, 130, 0);
+  }
+  .add-to-cart{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 35px;
+    padding-right: 35px;
+    border-radius: 30px;
+    border: none;
+    background-color:rgb(255, 216, 20);
+    margin-right: 8px;
+    transition: background-color 0.15s, opacity 0.15s;
+    cursor: pointer;
+    margin-bottom: 20px;
+  }
+  .add-to-cart:hover{
+    background-color: rgb(255, 205, 15);
+  }
+  .add-to-cart:active{
+    opacity: 0.5;
+  }
+  .buy-now{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 43px;
+    padding-right: 43px;
+    border: none;
+    border-radius: 30px;
+    background-color:rgb(255, 164, 28);
+    transition: background-color 0.15s, opacity 0.15s;
+    cursor: pointer;
+  }
+  .buy-now:hover{
+    background-color: rgb(255, 147, 15);
+  }
+  .buy-now:active{
+    opacity: 0.5;
+  }
+
+
+  .back-button{
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right: 9px;
+    padding-left: 9px;
+    margin:8px 8px 8px 0px;
+  }
+  .pages-text{
+    margin-right: 8px;
+  }
+  .next-button{
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right: 9px;
+    padding-left: 9px;
+  }
+
+
+  .stretch-button{
+    background-color:rgb(0, 204, 10);
+    border: none;
+    color: white;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    padding-right: 5px;
+    padding-left: 5px;
+    transition: padding-top 0.5s, padding-bottom 0.5s, padding-right 0.5s, padding-left 0.5s;
+    margin-bottom: 8px;
+  }
+  .stretch-button:hover{
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-right: 17px;
+    padding-left: 17px;
+  }
+
+
+  .shadow-12-button{
+    box-shadow:5px 5px 3px rgba(17, 17, 17, 0.15);
+    padding-top: 11px;
+    padding-bottom: 11px;
+    padding-left: 25px;
+    padding-right: 25px;
+    cursor: pointer;
+    background-color:rgb(0, 204, 10);
+    border: none;
+    color: white;
+    margin-bottom: 16px;
+  }
+  .shadow-12-button:active{
+    margin: 5px 0px 8px 5px;
+    box-shadow: none;
+  }
+
+
+  .three-button{
+    padding-top: 11px;
+    padding-bottom: 11px;
+    padding-left: 25px;
+    padding-right: 25px;
+    cursor: pointer;
+    background-color:rgb(0, 204, 10);
+    border: none;
+    color: white;
+    margin: 0px 8px 8px 8px;
+    transition: padding 0.5s, margin 0.5s;
+  }
+  .three-button:hover{
+    padding-left: 33px;
+    padding-right: 33px;
+    margin-left: 0px;
+    margin-right: 0px;
+  }

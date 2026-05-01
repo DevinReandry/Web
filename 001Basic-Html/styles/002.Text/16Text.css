@@ -1,0 +1,39 @@
+.p{
+    font-family: arial;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  .exer5e-pt1{
+    color: orange;
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+  .exer5e-pt2{
+    font-weight: bold;
+    font-size: 25px;
+  }
+  .exer5e-pt3{
+    font-weight: bold;
+    font-size: 45px;
+    margin-bottom: 8px;
+  }
+  .exer5e-pt4{
+    font-size: 18px;
+    margin-bottom: 25px;
+  }
+  .exer5e-pt5{
+    color: white;
+    background-color: rgb(0, 113, 227);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right: 13px;
+    padding-left: 13px;
+    font-weight: bold;
+  }
+  .span-innit{
+    margin-bottom: 28px;
+  }

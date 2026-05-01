@@ -1,0 +1,15 @@
+p{
+    font-family: arial;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  .arial-font{
+    font-size: 26px;
+    font-weight: bold;
+  }
+  .arial-fontexpt2{
+    font-size: 18px;
+    font-style: italic;
+    color: red;
+    margin: 5px 0 20px 0;  
+  }

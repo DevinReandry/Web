@@ -1,0 +1,50 @@
+p{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.yt-sb{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.firstv{
+    display: inline-block;
+    width: 300px;
+}
+.thumbnail-row{
+    margin-bottom: 12px;
+}
+.v1{
+    display: block;
+    width: 300px;
+}
+.yeahh{
+    align-items: center;
+    display: inline-block;
+}
+.pp{
+    display: inline-block;
+    width: 50px;
+    vertical-align: top;
+}
+.pfp{
+    width: 40px;
+    border-radius: 100%;
+}
+.description{
+    display: inline-block;
+    margin-bottom: 10px;
+    width: 245px;
+}
+.title{
+    margin-bottom: 8px;
+}
+.channel{
+    display: block;
+    margin-bottom: 8px;
+}
+.views{
+    display: block ;
+}

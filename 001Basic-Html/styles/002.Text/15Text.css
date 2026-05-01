@@ -1,0 +1,19 @@
+.p{
+    font-family: arial;
+    margin-bottom: 0;
+    margin-top: 0;
+    text-align: center;
+  }
+  .center-arial{
+    font-size: 28px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+  }
+  .center-arialpt2{
+    margin-bottom: 20px;
+  }
+  .center-arialpt3{
+    color: rgb(58, 108, 199);
+    margin-bottom:20px ;
+  }
