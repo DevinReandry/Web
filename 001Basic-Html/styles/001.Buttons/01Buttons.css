@@ -63,6 +63,9 @@
   .tweet-button:hover{
     box-shadow: 0px 5px 10px rgba(17, 17, 17, 0.15);
   }
+  .tweet-button:active{
+    opacity: 0.55;
+  }
 
 
   .request-button{
@@ -81,6 +84,9 @@
   }
   .request-button:hover{
     opacity: 0.7;
+  }
+  .request-button:active{
+    opacity: 0.6;
   }
 
 
@@ -101,6 +107,10 @@
   .add-button:hover{
     background-color: rgb(245, 205, 20);
   }
+  .add-button:active{
+    opacity: 0.7;
+  }
+
 
   .sign-button{
     padding-top: 12px;
@@ -117,6 +127,10 @@
   }
   .sign-button:hover{
     box-shadow: 0 2px 5px rgba(17, 17, 17, 0.15)
+  }
+  .sign-button:active{
+    box-shadow: none;
+    opacity: 0.5;
   }
 
 
@@ -136,6 +150,8 @@
   .get-button:hover{
     background-color:rgb(120, 70, 160);
   }
+
+
   .download-button{
     padding-top: 11px;
     padding-bottom: 11px;
@@ -173,6 +189,8 @@
   .apply-button:hover{
     background-color:rgb(25, 78, 148);
   }
+
+
   .save-button{
     padding-top: 11px;
     padding-bottom: 11px;
@@ -264,45 +282,46 @@
     padding-bottom: 2px;
     padding-right: 5px;
     padding-left: 5px;
-    transition: padding-top 0.5s, padding-bottom 0.5s, padding-right 0.5s, padding-left 0.5s;
-    margin-bottom: 8px;
+    transition: padding-top 0.5s, padding-bottom 0.5s, padding-right 0.5s, padding-left 0.5s, margin-bottom 0.5s;
+    margin-bottom: 28px;
   }
   .stretch-button:hover{
     padding-top: 12px;
     padding-bottom: 12px;
     padding-right: 17px;
     padding-left: 17px;
+    margin-bottom: 8px;
   }
 
 
   .shadow-12-button{
-    box-shadow:5px 5px 3px rgba(17, 17, 17, 0.15);
-    padding-top: 11px;
-    padding-bottom: 11px;
-    padding-left: 25px;
-    padding-right: 25px;
+    box-shadow:5px 5px 3px /*5px*/ rgba(17, 17, 17, 0.15); /*5px horizontal, 5px vertikal,
+    3px shadow blur(makin kecil makin nampak), 5px besarin padding dari bayangan*/
+    padding: 11px 25px; /*kiri dan kanan, atas dan bawah*/
     cursor: pointer;
     background-color:rgb(0, 204, 10);
     border: none;
     color: white;
     margin-bottom: 16px;
+    transition: all 0.1s ease;
+  }
+  .shadow-12-button:hover{
+    opacity: 0.7;
   }
   .shadow-12-button:active{
-    margin: 5px 0px 8px 5px;
+    opacity: 0.55;
     box-shadow: none;
+    transform: translate(5px, 5px);
   }
 
 
   .three-button{
-    padding-top: 11px;
-    padding-bottom: 11px;
-    padding-left: 25px;
-    padding-right: 25px;
+    padding: 11px 25px;
     cursor: pointer;
     background-color:rgb(0, 204, 10);
     border: none;
     color: white;
-    margin: 0px 8px 8px 8px;
+    margin: 0px 8px 8px 8px; /*top, right, bottom, left*/
     transition: padding 0.5s, margin 0.5s;
   }
   .three-button:hover{
